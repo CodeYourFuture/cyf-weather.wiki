@@ -19,36 +19,44 @@ Group discussion about the bigger (tech) picture for a project (encourage mentor
     * UX design, visual design, including responsive design 
   * Coding
     * visual impl. 
-    * visual impl. 
     * interaction impl.
   * Testing
   * Hosting
-  * Code storage for collaboration
-  * marketing, SEO, ...
+  * Source control for backup, collab, etc. (git, github)
+  * Marketing, SEO, ...
   * ... ?
-  * these are NOT chronological
-
-## A minimal road-map for today:
-  * understand what you're trying to build
+  * Note: These do NOT simply run in chronological order
 
 ## Make it clear that there are some possible project directions
   * e.g. spend more time on responsive css
   * e.g. spend more time on fetch, error handling
 
+## A minimal road-map for today:
+* Understand what you're trying to build
+* Get your app basics in place (forked and cloned from the starting project)
+* Follow the project guide at your own pace
+  * We'll be starting with a prototype with plain HTML and CSS, before thinking about React components
+  * After, we'll use static JSON before we use live JSON from the API
+* Keep checking in your work to git and pushing to your github repo
+* Keep going back to the spec to check you're building what was asked for!  Ideally, you'd keep going back to the customer.
+* Ensure you're in a good position towards the end of the day to be able continue in homework
+* Optional: A short JS-basics practice, after lunch.  Perhaps also an experiment with fetch.
+
 ## Task: let's look at the app in some detail
 
-(Goal: understand what you're trying to build.  Discover subtle detail.)
+The goal is to try to understand what you're trying to build.  Also to notice subtle detail.
 
 With a partner:
 * look at the video of the app in use
-* make a note of interesting features, user interactions, application feedback
+* what interesting features do you notice?  what user interactions, what application feedback?
 
-Bring it back to group discussion.  Go round with one contribution from each pair till we've found some of the subtle design features.
+Group discussion: go round with one contribution from each pair till we've found some of the subtle design features.
 
-* clarify: Your "boss" is asking you to build it so it looks exactly this way.  Therefore much* of the visual design for THIS app has been done for you.  (* see below)
+* clarify: In this project, your "boss" is asking you to build it so that it looks exactly this way.  Therefore much* of the visual design for THIS app has been done for you.  (* see below)
 
 * What *hasn't* been specified?
   * error handling
     * what errors might we get?
-  * what else hasn't been specified ?
-  
+  * what else hasn't been specified? (responsive design)
+
+* Start onto the project document
