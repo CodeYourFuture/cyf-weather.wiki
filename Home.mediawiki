@@ -1,0 +1,3 @@
+Welcome to the cyf-weather wiki!
+
+[[Project intro plan]]
