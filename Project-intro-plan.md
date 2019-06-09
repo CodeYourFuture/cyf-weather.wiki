@@ -1,4 +1,4 @@
-# A plan for an in-person project intro
+# Mentor notes for project intro
 
 * A quick 2-minute glimpse at the working project, for context.  Let the students see what they're going to be building today.  Not hands-on, yet (we'll get there, soon).
 * Clarify: This will be individual work, at your OWN pace, with lots of mentor support.
@@ -73,9 +73,20 @@ Group discussion: go round with one contribution from each pair till we've found
 
 https://github.com/CodeYourFuture/cyf-weather
 
+# Setup
 
-By lunch:
+All to run through setup before we have any fun.
+Checks:
+- [ ] Student has created a fork 
+- [ ] Student has pushed one (trivial) commit to it.  
+  - e.g. change the name of the html title from React App to "My Weather App".
+- [ ] Student can demonstrate: "how will you submit more changes to your code, in future?"
 
-* Everyone is on github
-* Everyone has a (probably empty) app hosted on netlify
-* Everyone's github mentions their deployed project URL.
+# By lunch:
+
+- [ ] Everyone is on github
+- [ ] Everyone has a (probably quite empty) app hosted on netlify
+- [ ] Everyone's github mentions their deployed project URL (mussie-weather-app.netlify.com).
+
+Mentor note: [netlify deploy instructions](https://gist.github.com/nbogie/bf58a391fab6884f77a6adec66047181). 
+ Those are manual.  Eventually students will want to use github setup, so that pushing to master does everything for them.  Have the students link their github in their netlify account before running the netlify deploy process for the first time. 
