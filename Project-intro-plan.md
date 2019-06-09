@@ -54,6 +54,8 @@ Everyone will try to get the basics working, but after that...
 
 The goal is to try to understand what you're trying to build.  Also to notice subtle detail.
 
+https://github.com/CodeYourFuture/cyf-weather/blob/master/README.md#aim
+
 With a partner:
 * look at the video of the app in use
 * what interesting features do you notice?  what user interactions, what application feedback?
@@ -70,3 +72,10 @@ Group discussion: go round with one contribution from each pair till we've found
 * Start onto the project document
 
 https://github.com/CodeYourFuture/cyf-weather
+
+
+By lunch:
+
+* Everyone is on github
+* Everyone has a (probably empty) app hosted on netlify
+* Everyone's github mentions their deployed project URL.
