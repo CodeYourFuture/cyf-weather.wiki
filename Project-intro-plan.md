@@ -30,6 +30,8 @@ Have the students and mentor shout out aspects of production until we have more 
   * ... ?
   * Note: These do NOT simply run in chronological order
 
+Make sure everyone's clear which parts we're focusing on with this project.
+
 ## Possible project emphases
 
 Everyone will try to get the basics working, but after that...
