@@ -1,25 +1,28 @@
 # A plan for an in-person project intro
 
-* A quick glimpse at the working project, for context.  Let the students see what they're going to be building today.  Not hands-on, yet.
-* Clarify: individual work, at your OWN pace, with lots of mentor support.
+* A quick 2-minute glimpse at the working project, for context.  Let the students see what they're going to be building today.  Not hands-on, yet (we'll get there, soon).
+* Clarify: This will be individual work, at your OWN pace, with lots of mentor support.
   * (future weeks may have more collaboration).
 * There are no stupid questions:
   * We don't expect you to have remembered everything from class!
   * This is your opportunity to ask anything about ANY of the tech we use.
-* On what success looks like in this module:
+* What success looks like in this module:
   * The objective is NOT to make the app - the objective is to learn and practice, by *trying* to make the app.
     * If you make the app but do not understand your code.  Is that success?  Your next practice project will be just as tough and you will always need the same amount of help.
-    * If you do not complete the app, BUT you improve your understanding, that is SUCCESS, because your next practice project will be easier and you will need less help!
+    * If you do not complete the app, BUT you DO improve your understanding, that is SUCCESS, because your next practice project will be easier and you will need less help!
 
 ## The bigger tech picture
 
-Group discussion about the bigger (tech) picture for a project (encourage mentors to contribute, too). For this project we're going to fast-forward to the coding (HTML,CSS,JS) because we've been given a design.
+Short discussion about the bigger (tech) picture for a project (encourage mentors to contribute, too). For this project we're going to fast-forward to the coding (HTML,CSS,JS) because we've been given a design.
 
-  * Design: 
-    * UX design, visual design, including responsive design 
+Have the students and mentor shout out aspects of production until we have more or less these bones in place:  
+
+  * Design:
+    * UX design, visual design, including responsive design, sound design, ...
   * Coding
     * visual impl. 
     * interaction impl.
+    * audio impl.?
   * Testing
   * Hosting
   * Source control for backup, collab, etc. (git, github)
@@ -27,8 +30,12 @@ Group discussion about the bigger (tech) picture for a project (encourage mentor
   * ... ?
   * Note: These do NOT simply run in chronological order
 
-## Make it clear that there are some possible project directions
-  * e.g. spend more time on responsive css
+## Possible project emphases
+
+Everyone will try to get the basics working, but after that...
+
+...there are some possible project directions:
+  * e.g. spend more time on css & responsive design
   * e.g. spend more time on fetch, error handling
 
 ## A minimal road-map for today:
