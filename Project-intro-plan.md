@@ -98,3 +98,5 @@ Checks:
 
 Mentor note: [netlify deploy instructions](https://gist.github.com/nbogie/bf58a391fab6884f77a6adec66047181). 
  Those are manual.  Eventually students will want to use github setup, so that pushing to master does everything for them.  Have the students link their github in their netlify account before running the netlify deploy process for the first time. 
+
+Fill in Feedback Form: Students to mentors: https://forms.gle/svzuNffT4KipQPNN6
