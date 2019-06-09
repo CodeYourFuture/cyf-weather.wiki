@@ -13,7 +13,7 @@
 
 ## The bigger tech picture
 
-Group discussion about the bigger (tech) picture for a project (encourage mentors to contribute, too):
+Group discussion about the bigger (tech) picture for a project (encourage mentors to contribute, too). For this project we're going to fast-forward to the coding (HTML,CSS,JS) because we've been given a design.
 
   * Design: 
     * UX design, visual design, including responsive design 
@@ -38,6 +38,7 @@ Group discussion about the bigger (tech) picture for a project (encourage mentor
   * We'll be starting with a prototype with plain HTML and CSS, before thinking about React components
   * After, we'll use static JSON before we use live JSON from the API
 * Keep checking in your work to git and pushing to your github repo
+* Get it hosted early today - don't wait til you're "finished".  It's a good way to check for problems.
 * Keep going back to the spec to check you're building what was asked for!  Ideally, you'd keep going back to the customer.
 * Ensure you're in a good position towards the end of the day to be able continue in homework
 * Optional: A short JS-basics practice, after lunch.  Perhaps also an experiment with fetch.
