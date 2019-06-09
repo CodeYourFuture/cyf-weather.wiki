@@ -69,11 +69,14 @@ Group discussion: go round with one contribution from each pair till we've found
     * what errors might we get?
   * what else hasn't been specified? (responsive design)
 
-* Start onto the project document
+* What are you confident about?
+* What bits are you worried about?
+
+## Start onto the project document
 
 https://github.com/CodeYourFuture/cyf-weather
 
-# Setup
+## Post-Setup checkpoint
 
 All to run through setup before we have any fun.
 Checks:
@@ -82,11 +85,14 @@ Checks:
   - e.g. change the name of the html title from React App to "My Weather App".
 - [ ] Student can demonstrate: "how will you submit more changes to your code, in future?"
 
-# By lunch:
+## Lunch checkpoint
 
 - [ ] Everyone is on github
 - [ ] Everyone has a (probably quite empty) app hosted on netlify
 - [ ] Everyone's github mentions their deployed project URL (mussie-weather-app.netlify.com).
+- [ ] Everyone has submitted their two URLs, here: https://forms.gle/56Ncpz44Jbrz3EZC7
+
+# Misc notes
 
 Mentor note: [netlify deploy instructions](https://gist.github.com/nbogie/bf58a391fab6884f77a6adec66047181). 
  Those are manual.  Eventually students will want to use github setup, so that pushing to master does everything for them.  Have the students link their github in their netlify account before running the netlify deploy process for the first time. 
