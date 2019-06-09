@@ -68,3 +68,5 @@ Group discussion: go round with one contribution from each pair till we've found
   * what else hasn't been specified? (responsive design)
 
 * Start onto the project document
+
+https://github.com/CodeYourFuture/cyf-weather
