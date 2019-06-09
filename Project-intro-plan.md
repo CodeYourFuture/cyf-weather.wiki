@@ -1,6 +1,6 @@
 # Mentor notes for project intro
 
-* A quick 2-minute glimpse at the working project, for context.  Let the students see what they're going to be building today.  Not hands-on, yet (we'll get there, soon).
+* A quick 30-second glimpse at the working project, for context.  Let the students see what they're going to be building today.  Not hands-on, yet (we'll get there, soon).
 * Clarify: This will be individual work, at your OWN pace, with lots of mentor support.
   * (future weeks may have more collaboration).
 * There are no stupid questions:
